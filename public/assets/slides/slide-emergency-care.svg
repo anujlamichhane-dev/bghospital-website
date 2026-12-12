@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A5E22" />
+      <stop offset="60%" stop-color="#138834" />
+      <stop offset="100%" stop-color="#065F46" />
+    </linearGradient>
+    <pattern id="dots3" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1.5" fill="rgba(255,255,255,0.12)" />
+    </pattern>
+  </defs>
+  <rect width="1600" height="720" fill="url(#bg3)" />
+  <rect width="1600" height="720" fill="url(#dots3)" />
+  <circle cx="1230" cy="360" r="245" fill="rgba(255,255,255,0.06)" />
+  <rect x="1115" y="245" width="230" height="230" rx="36" fill="rgba(255,255,255,0.09)" stroke="rgba(220,252,231,0.35)" stroke-width="2" />
+  <path d="M1208 292H1252V338H1298V382H1252V428H1208V382H1162V338H1208V292Z" fill="#FFFFFF" opacity="0.92" />
+  <path d="M900 490 L1020 490 L1055 430 L1095 545 L1140 375 L1185 520 L1220 470 L1255 490 L1520 490" stroke="#BBF7D0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+</svg>

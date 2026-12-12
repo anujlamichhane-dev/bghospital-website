@@ -1,0 +1,6 @@
+{
+  "name": "BG Hospital & Research Centre",
+  "description": "Official portal for BG Hospital & Research Centre Pvt. Ltd., Matepani, Pokhara-12 — Western Nepal's pioneer neuropsychiatric, geriatric, rehabilitation, and multi-specialty hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

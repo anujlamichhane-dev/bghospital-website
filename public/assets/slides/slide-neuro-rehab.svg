@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E20" />
+      <stop offset="55%" stop-color="#0F7B2E" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+    <pattern id="grid2" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1600" height="720" fill="url(#bg2)" />
+  <rect width="1600" height="720" fill="url(#grid2)" />
+  <circle cx="1220" cy="360" r="270" fill="rgba(255,255,255,0.05)" />
+  <circle cx="1220" cy="360" r="195" fill="rgba(255,255,255,0.07)" stroke="rgba(187,247,208,0.28)" stroke-width="2" />
+  <g transform="translate(1110, 245)" stroke="#DCFCE7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M110 215V130" />
+    <path d="M110 130C110 78 68 45 30 45C15 45 5 55 5 70C5 85 18 100 32 108C15 118 8 135 12 152C16 170 35 180 56 178C65 198 85 215 110 215Z" fill="rgba(255,255,255,0.08)" />
+    <path d="M110 130C110 78 152 45 190 45C205 45 215 55 215 70C215 85 202 100 188 108C205 118 212 135 208 152C204 170 185 180 164 178C155 198 135 215 110 215Z" fill="rgba(255,255,255,0.08)" />
+    <path d="M55 88C70 88 82 98 82 112" />
+    <path d="M165 88C150 88 138 98 138 112" />
+    <path d="M48 138C64 134 78 142 84 155" />
+    <path d="M172 138C156 134 142 142 136 155" />
+  </g>
+  <path d="M0 640 Q 400 570 820 635 T 1600 610 L 1600 720 L 0 720 Z" fill="rgba(6,78,32,0.45)" />
+</svg>
